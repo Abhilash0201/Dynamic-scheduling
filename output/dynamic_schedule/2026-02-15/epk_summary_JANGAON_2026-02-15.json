@@ -1,0 +1,31 @@
+{
+  "depot": "JANGAON",
+  "target_date": "2026-02-15",
+  "predicted_depot_pkm": 1778039.25,
+  "total_services": 111,
+  "count_add_slot": 3,
+  "count_cut": 0,
+  "count_no_change": 108,
+  "total_allocated_pkm": 1412563.0532976824,
+  "quadrant_counts": {
+    "OVERSUPPLY": 67,
+    "UNDERSUPPLY": 44
+  },
+  "quadrant_pcts": {
+    "OVERSUPPLY": 60.4,
+    "UNDERSUPPLY": 39.6
+  },
+  "total_revenue": 1914695.4828867908,
+  "total_contribution": 729970.4828867904,
+  "total_planned_kms": 47389.0,
+  "depot_avg_epk": 40.661772809591135,
+  "depot_avg_or": 0.6682482980804407,
+  "revenue_by_quadrant": {
+    "OVERSUPPLY": 1060042.7428534029,
+    "UNDERSUPPLY": 854652.7400333876
+  },
+  "contribution_by_quadrant": {
+    "OVERSUPPLY": 324592.742853403,
+    "UNDERSUPPLY": 405377.7400333876
+  }
+}

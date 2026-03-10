@@ -1,0 +1,35 @@
+{
+  "depot": "MAHABOOBABAD",
+  "target_date": "2026-02-22",
+  "predicted_depot_pkm": 1091513.125,
+  "total_services": 74,
+  "count_add_slot": 29,
+  "count_cut": 4,
+  "count_no_change": 41,
+  "total_allocated_pkm": 1040924.0655285378,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 56,
+    "OVERSUPPLY": 14,
+    "INEFFICIENT": 4
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 75.7,
+    "OVERSUPPLY": 18.9,
+    "INEFFICIENT": 5.4
+  },
+  "total_revenue": 1412789.6302320533,
+  "total_contribution": 661189.6302320533,
+  "total_planned_kms": 30064.0,
+  "depot_avg_epk": 46.64672277478734,
+  "depot_avg_or": 0.7681892527244366,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 10777.656133338613,
+    "OVERSUPPLY": 200260.62172080783,
+    "UNDERSUPPLY": 1201751.352377907
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -23472.343866661387,
+    "OVERSUPPLY": 54135.62172080783,
+    "UNDERSUPPLY": 630526.3523779069
+  }
+}

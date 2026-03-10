@@ -1,0 +1,35 @@
+{
+  "depot": "IBRAHIMPATNAM",
+  "target_date": "2026-02-21",
+  "predicted_depot_pkm": 1665303.625,
+  "total_services": 186,
+  "count_add_slot": 86,
+  "count_cut": 1,
+  "count_no_change": 99,
+  "total_allocated_pkm": 1606135.0220796526,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 145,
+    "OVERSUPPLY": 40,
+    "INEFFICIENT": 1
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 78.0,
+    "OVERSUPPLY": 21.5,
+    "INEFFICIENT": 0.5
+  },
+  "total_revenue": 2648824.3348380746,
+  "total_contribution": 1550831.834838075,
+  "total_planned_kms": 43919.7,
+  "depot_avg_epk": 62.94040194633046,
+  "depot_avg_or": 0.8483100241045279,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 754.0742788511204,
+    "OVERSUPPLY": 602254.6699724507,
+    "UNDERSUPPLY": 2045815.5905867731
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -3645.9257211488793,
+    "OVERSUPPLY": 305734.66997245076,
+    "UNDERSUPPLY": 1248743.0905867731
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "depot": "HYDERABAD-II",
+  "target_date": "2026-02-25",
+  "predicted_depot_pkm": 1539641.0,
+  "total_services": 84,
+  "count_add_slot": 45,
+  "count_cut": 6,
+  "count_no_change": 33,
+  "total_allocated_pkm": 1366267.9068690366,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 61,
+    "OVERSUPPLY": 16,
+    "INEFFICIENT": 7
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 72.6,
+    "OVERSUPPLY": 19.0,
+    "INEFFICIENT": 8.3
+  },
+  "total_revenue": 1892800.6472611683,
+  "total_contribution": 895175.6472611683,
+  "total_planned_kms": 39905.0,
+  "depot_avg_epk": 50.92190257177889,
+  "depot_avg_or": 0.8154954408676642,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 87901.8404589274,
+    "OVERSUPPLY": 335434.4283754352,
+    "UNDERSUPPLY": 1469464.3784268058
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -32748.1595410726,
+    "OVERSUPPLY": 80584.42837543515,
+    "UNDERSUPPLY": 847339.3784268057
+  }
+}

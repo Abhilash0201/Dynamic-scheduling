@@ -1,0 +1,35 @@
+{
+  "depot": "PARKAL",
+  "target_date": "2026-02-25",
+  "predicted_depot_pkm": 1247927.5,
+  "total_services": 69,
+  "count_add_slot": 41,
+  "count_cut": 2,
+  "count_no_change": 26,
+  "total_allocated_pkm": 1107641.0510201857,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 56,
+    "OVERSUPPLY": 11,
+    "INEFFICIENT": 2
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 81.2,
+    "OVERSUPPLY": 15.9,
+    "INEFFICIENT": 2.9
+  },
+  "total_revenue": 1511364.1421904815,
+  "total_contribution": 776039.142190482,
+  "total_planned_kms": 29413.0,
+  "depot_avg_epk": 51.71309514073558,
+  "depot_avg_or": 0.8515499516809675,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 10925.160210990343,
+    "OVERSUPPLY": 190589.24736894725,
+    "UNDERSUPPLY": 1309849.7346105443
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -6324.839789009658,
+    "OVERSUPPLY": 44489.247368947246,
+    "UNDERSUPPLY": 737874.7346105443
+  }
+}

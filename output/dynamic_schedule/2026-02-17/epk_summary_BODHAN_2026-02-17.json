@@ -1,0 +1,35 @@
+{
+  "depot": "BODHAN",
+  "target_date": "2026-02-17",
+  "predicted_depot_pkm": 1508556.5,
+  "total_services": 98,
+  "count_add_slot": 31,
+  "count_cut": 7,
+  "count_no_change": 60,
+  "total_allocated_pkm": 1374569.7249790374,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 53,
+    "OVERSUPPLY": 34,
+    "INEFFICIENT": 11
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 54.1,
+    "OVERSUPPLY": 34.7,
+    "INEFFICIENT": 11.2
+  },
+  "total_revenue": 1847123.843603513,
+  "total_contribution": 630923.8436035131,
+  "total_planned_kms": 48648.0,
+  "depot_avg_epk": 41.73260198344273,
+  "depot_avg_or": 0.7024468550823965,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 87079.22327075091,
+    "OVERSUPPLY": 663038.4352243163,
+    "UNDERSUPPLY": 1097006.1851084458
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -107745.77672924909,
+    "OVERSUPPLY": 151713.43522431632,
+    "UNDERSUPPLY": 586956.1851084458
+  }
+}

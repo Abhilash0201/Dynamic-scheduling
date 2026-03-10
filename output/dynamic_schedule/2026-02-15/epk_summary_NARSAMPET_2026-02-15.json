@@ -1,0 +1,35 @@
+{
+  "depot": "NARSAMPET",
+  "target_date": "2026-02-15",
+  "predicted_depot_pkm": 1235396.875,
+  "total_services": 88,
+  "count_add_slot": 0,
+  "count_cut": 6,
+  "count_no_change": 82,
+  "total_allocated_pkm": 968101.0649307146,
+  "quadrant_counts": {
+    "OVERSUPPLY": 66,
+    "UNDERSUPPLY": 12,
+    "INEFFICIENT": 10
+  },
+  "quadrant_pcts": {
+    "OVERSUPPLY": 75.0,
+    "UNDERSUPPLY": 13.6,
+    "INEFFICIENT": 11.4
+  },
+  "total_revenue": 1281903.9535648017,
+  "total_contribution": 332428.9535648018,
+  "total_planned_kms": 37979.0,
+  "depot_avg_epk": 33.93270632163323,
+  "depot_avg_or": 0.572442144134381,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 88709.14766885011,
+    "OVERSUPPLY": 994258.900055747,
+    "UNDERSUPPLY": 198935.90584020462
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -26765.85233114989,
+    "OVERSUPPLY": 274308.900055747,
+    "UNDERSUPPLY": 84885.90584020462
+  }
+}

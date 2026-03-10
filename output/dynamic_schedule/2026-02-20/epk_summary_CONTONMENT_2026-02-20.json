@@ -1,0 +1,35 @@
+{
+  "depot": "CONTONMENT",
+  "target_date": "2026-02-20",
+  "predicted_depot_pkm": 1810083.0,
+  "total_services": 280,
+  "count_add_slot": 134,
+  "count_cut": 10,
+  "count_no_change": 136,
+  "total_allocated_pkm": 1650309.8419626602,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 168,
+    "OVERSUPPLY": 101,
+    "INEFFICIENT": 11
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 60.0,
+    "OVERSUPPLY": 36.1,
+    "INEFFICIENT": 3.9
+  },
+  "total_revenue": 2566156.8340520896,
+  "total_contribution": 1413263.3340520896,
+  "total_planned_kms": 46115.740000000005,
+  "depot_avg_epk": 57.936014980147505,
+  "depot_avg_or": 0.8255174607748894,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 12338.597185720879,
+    "OVERSUPPLY": 777116.1367596773,
+    "UNDERSUPPLY": 1776702.1001066915
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -22951.40281427912,
+    "OVERSUPPLY": 296525.6367596773,
+    "UNDERSUPPLY": 1139689.1001066915
+  }
+}

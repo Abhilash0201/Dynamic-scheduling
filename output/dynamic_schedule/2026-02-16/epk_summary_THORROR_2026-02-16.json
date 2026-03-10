@@ -1,0 +1,35 @@
+{
+  "depot": "THORROR",
+  "target_date": "2026-02-16",
+  "predicted_depot_pkm": 1797509.125,
+  "total_services": 92,
+  "count_add_slot": 61,
+  "count_cut": 1,
+  "count_no_change": 30,
+  "total_allocated_pkm": 1619037.302971924,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 84,
+    "OVERSUPPLY": 7,
+    "INEFFICIENT": 1
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 91.3,
+    "OVERSUPPLY": 7.6,
+    "INEFFICIENT": 1.1
+  },
+  "total_revenue": 2248837.4984643008,
+  "total_contribution": 1252437.4984643005,
+  "total_planned_kms": 39856.0,
+  "depot_avg_epk": 57.010869014815974,
+  "depot_avg_or": 0.915097232123962,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 0.0,
+    "OVERSUPPLY": 137702.6404452689,
+    "UNDERSUPPLY": 2111134.8580190316
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -11325.0,
+    "OVERSUPPLY": 48377.64044526888,
+    "UNDERSUPPLY": 1215384.8580190316
+  }
+}

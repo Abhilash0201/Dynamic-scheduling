@@ -1,0 +1,35 @@
+{
+  "depot": "HAKIMPET",
+  "target_date": "2026-02-14",
+  "predicted_depot_pkm": 1120932.375,
+  "total_services": 148,
+  "count_add_slot": 37,
+  "count_cut": 2,
+  "count_no_change": 109,
+  "total_allocated_pkm": 1065484.758721956,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 95,
+    "OVERSUPPLY": 50,
+    "INEFFICIENT": 3
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 64.2,
+    "OVERSUPPLY": 33.8,
+    "INEFFICIENT": 2.0
+  },
+  "total_revenue": 1686146.6317465962,
+  "total_contribution": 917754.381746596,
+  "total_planned_kms": 30735.690000000002,
+  "depot_avg_epk": 54.6072407872821,
+  "depot_avg_or": 0.7647425421528549,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 7936.957491291258,
+    "OVERSUPPLY": 465335.0575899999,
+    "UNDERSUPPLY": 1212874.6166653049
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -2688.042508708743,
+    "OVERSUPPLY": 207924.30758999992,
+    "UNDERSUPPLY": 712518.1166653048
+  }
+}

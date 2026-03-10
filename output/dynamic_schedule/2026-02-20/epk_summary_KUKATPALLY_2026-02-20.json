@@ -1,0 +1,35 @@
+{
+  "depot": "KUKATPALLY",
+  "target_date": "2026-02-20",
+  "predicted_depot_pkm": 1367515.5,
+  "total_services": 205,
+  "count_add_slot": 61,
+  "count_cut": 11,
+  "count_no_change": 133,
+  "total_allocated_pkm": 1246908.4071931434,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 128,
+    "OVERSUPPLY": 64,
+    "INEFFICIENT": 13
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 62.4,
+    "OVERSUPPLY": 31.2,
+    "INEFFICIENT": 6.3
+  },
+  "total_revenue": 1880062.4399115646,
+  "total_contribution": 947435.9399115646,
+  "total_planned_kms": 37305.06,
+  "depot_avg_epk": 52.05251229707407,
+  "depot_avg_or": 0.7463823785513353,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 21291.685623768506,
+    "OVERSUPPLY": 507589.86652230966,
+    "UNDERSUPPLY": 1351180.8877654865
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -33284.814376231494,
+    "OVERSUPPLY": 199989.86652230966,
+    "UNDERSUPPLY": 780730.8877654864
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "depot": "HANAMKONDA",
+  "target_date": "2026-02-15",
+  "predicted_depot_pkm": 1499594.25,
+  "total_services": 160,
+  "count_add_slot": 15,
+  "count_cut": 15,
+  "count_no_change": 130,
+  "total_allocated_pkm": 1207807.4685369553,
+  "quadrant_counts": {
+    "OVERSUPPLY": 101,
+    "UNDERSUPPLY": 40,
+    "INEFFICIENT": 19
+  },
+  "quadrant_pcts": {
+    "OVERSUPPLY": 63.1,
+    "UNDERSUPPLY": 25.0,
+    "INEFFICIENT": 11.9
+  },
+  "total_revenue": 1778319.2180640306,
+  "total_contribution": 542419.2180640305,
+  "total_planned_kms": 49436.0,
+  "depot_avg_epk": 41.058980870174004,
+  "depot_avg_or": 0.5908008293332389,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 99411.71086854294,
+    "OVERSUPPLY": 1202222.189073289,
+    "UNDERSUPPLY": 476685.31812219846
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -105813.28913145706,
+    "OVERSUPPLY": 380497.1890732891,
+    "UNDERSUPPLY": 267735.31812219846
+  }
+}

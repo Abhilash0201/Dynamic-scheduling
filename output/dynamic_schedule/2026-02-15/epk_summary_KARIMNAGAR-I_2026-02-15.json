@@ -1,0 +1,35 @@
+{
+  "depot": "KARIMNAGAR-I",
+  "target_date": "2026-02-15",
+  "predicted_depot_pkm": 1159891.75,
+  "total_services": 100,
+  "count_add_slot": 0,
+  "count_cut": 22,
+  "count_no_change": 78,
+  "total_allocated_pkm": 818153.4184236152,
+  "quadrant_counts": {
+    "OVERSUPPLY": 65,
+    "INEFFICIENT": 32,
+    "UNDERSUPPLY": 3
+  },
+  "quadrant_pcts": {
+    "OVERSUPPLY": 65.0,
+    "INEFFICIENT": 32.0,
+    "UNDERSUPPLY": 3.0
+  },
+  "total_revenue": 1136987.1822989865,
+  "total_contribution": 62612.18229898636,
+  "total_planned_kms": 42975.0,
+  "depot_avg_epk": 27.79430633446842,
+  "depot_avg_or": 0.44708196166463293,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 257759.70662203783,
+    "OVERSUPPLY": 832580.3953915264,
+    "UNDERSUPPLY": 46647.08028542208
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -172490.29337796217,
+    "OVERSUPPLY": 216255.39539152643,
+    "UNDERSUPPLY": 18847.080285422082
+  }
+}

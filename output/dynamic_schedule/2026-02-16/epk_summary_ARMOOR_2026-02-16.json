@@ -1,0 +1,35 @@
+{
+  "depot": "ARMOOR",
+  "target_date": "2026-02-16",
+  "predicted_depot_pkm": 1380185.375,
+  "total_services": 92,
+  "count_add_slot": 32,
+  "count_cut": 10,
+  "count_no_change": 50,
+  "total_allocated_pkm": 1266753.3179867342,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 59,
+    "OVERSUPPLY": 23,
+    "INEFFICIENT": 10
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 64.1,
+    "OVERSUPPLY": 25.0,
+    "INEFFICIENT": 10.9
+  },
+  "total_revenue": 1677057.1163521842,
+  "total_contribution": 737382.1163521837,
+  "total_planned_kms": 37587.0,
+  "depot_avg_epk": 45.16151734959235,
+  "depot_avg_or": 0.7615497331337965,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 28172.140954635084,
+    "OVERSUPPLY": 392204.3251631909,
+    "UNDERSUPPLY": 1256680.6502343577
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -66227.85904536491,
+    "OVERSUPPLY": 112004.32516319092,
+    "UNDERSUPPLY": 691605.6502343578
+  }
+}

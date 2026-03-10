@@ -1,0 +1,35 @@
+{
+  "depot": "BHUPALAPALLAY",
+  "target_date": "2026-02-22",
+  "predicted_depot_pkm": 1441258.625,
+  "total_services": 77,
+  "count_add_slot": 39,
+  "count_cut": 5,
+  "count_no_change": 33,
+  "total_allocated_pkm": 1299635.7560611323,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 63,
+    "OVERSUPPLY": 9,
+    "INEFFICIENT": 5
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 81.8,
+    "OVERSUPPLY": 11.7,
+    "INEFFICIENT": 6.5
+  },
+  "total_revenue": 1818694.225424489,
+  "total_contribution": 931844.2254244891,
+  "total_planned_kms": 35474.0,
+  "depot_avg_epk": 51.003980809711734,
+  "depot_avg_or": 0.816233901822681,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 17481.237577800704,
+    "OVERSUPPLY": 162792.25313148004,
+    "UNDERSUPPLY": 1638420.7347152082
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -39718.762422199296,
+    "OVERSUPPLY": 55492.25313148005,
+    "UNDERSUPPLY": 916070.7347152083
+  }
+}

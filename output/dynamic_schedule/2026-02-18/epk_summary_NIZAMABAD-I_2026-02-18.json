@@ -1,0 +1,35 @@
+{
+  "depot": "NIZAMABAD-I",
+  "target_date": "2026-02-18",
+  "predicted_depot_pkm": 1530875.75,
+  "total_services": 124,
+  "count_add_slot": 10,
+  "count_cut": 9,
+  "count_no_change": 105,
+  "total_allocated_pkm": 1364948.361955061,
+  "quadrant_counts": {
+    "OVERSUPPLY": 56,
+    "UNDERSUPPLY": 50,
+    "INEFFICIENT": 18
+  },
+  "quadrant_pcts": {
+    "OVERSUPPLY": 45.2,
+    "UNDERSUPPLY": 40.3,
+    "INEFFICIENT": 14.5
+  },
+  "total_revenue": 1818212.6215994114,
+  "total_contribution": 538687.6215994111,
+  "total_planned_kms": 51181.0,
+  "depot_avg_epk": 36.57387921341104,
+  "depot_avg_or": 0.6097697234671737,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 196120.68336737645,
+    "OVERSUPPLY": 761087.0734320227,
+    "UNDERSUPPLY": 861004.8648000122
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -48479.31663262356,
+    "OVERSUPPLY": 200437.07343202273,
+    "UNDERSUPPLY": 386729.86480001215
+  }
+}

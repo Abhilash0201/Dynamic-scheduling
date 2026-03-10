@@ -1,0 +1,698 @@
+{
+  "ARMOOR": {
+    "depot": "ARMOOR",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 984644.0625,
+    "total_services": 92,
+    "count_add_slot": 9,
+    "count_cut": 15,
+    "count_no_change": 68,
+    "total_allocated_pkm": 907768.4694607374,
+    "quadrant_counts": {
+      "OVERSUPPLY": 54,
+      "INEFFICIENT": 19,
+      "UNDERSUPPLY": 19
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 58.7,
+      "INEFFICIENT": 20.7,
+      "UNDERSUPPLY": 20.7
+    },
+    "total_revenue": 1201577.1896928006,
+    "total_contribution": 261902.18969280078,
+    "total_planned_kms": 37587.0,
+    "depot_avg_epk": 32.37569917063811,
+    "depot_avg_or": 0.5460171177203963,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 114924.5638471642,
+      "OVERSUPPLY": 723155.1308926855,
+      "UNDERSUPPLY": 363497.4949529511
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -86925.4361528358,
+      "OVERSUPPLY": 165105.13089268547,
+      "UNDERSUPPLY": 183722.49495295112
+    }
+  },
+  "BANSWADA": {
+    "depot": "BANSWADA",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 989202.375,
+    "total_services": 87,
+    "count_add_slot": 1,
+    "count_cut": 12,
+    "count_no_change": 74,
+    "total_allocated_pkm": 862038.0915914981,
+    "quadrant_counts": {
+      "OVERSUPPLY": 58,
+      "UNDERSUPPLY": 15,
+      "INEFFICIENT": 14
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 66.7,
+      "UNDERSUPPLY": 17.2,
+      "INEFFICIENT": 16.1
+    },
+    "total_revenue": 1135344.971128683,
+    "total_contribution": 247519.97112868272,
+    "total_planned_kms": 35513.0,
+    "depot_avg_epk": 31.634297063672296,
+    "depot_avg_or": 0.5382186978553681,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 61387.457626388146,
+      "OVERSUPPLY": 795841.8743705678,
+      "UNDERSUPPLY": 278115.63913172676
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -66237.54237361185,
+      "OVERSUPPLY": 183191.87437056782,
+      "UNDERSUPPLY": 130565.63913172676
+    }
+  },
+  "BHUPALAPALLAY": {
+    "depot": "BHUPALAPALLAY",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1302363.875,
+    "total_services": 77,
+    "count_add_slot": 5,
+    "count_cut": 5,
+    "count_no_change": 67,
+    "total_allocated_pkm": 984000.418622972,
+    "quadrant_counts": {
+      "OVERSUPPLY": 46,
+      "UNDERSUPPLY": 23,
+      "INEFFICIENT": 8
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 59.7,
+      "UNDERSUPPLY": 29.9,
+      "INEFFICIENT": 10.4
+    },
+    "total_revenue": 1376717.3435353707,
+    "total_contribution": 489867.3435353706,
+    "total_planned_kms": 35474.0,
+    "depot_avg_epk": 38.55973510019842,
+    "depot_avg_or": 0.6168805106987498,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 46410.499269604006,
+      "OVERSUPPLY": 802735.4151505745,
+      "UNDERSUPPLY": 527571.4291151921
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -44689.500730395994,
+      "OVERSUPPLY": 269235.41515057447,
+      "UNDERSUPPLY": 265321.42911519215
+    }
+  },
+  "BODHAN": {
+    "depot": "BODHAN",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1308059.75,
+    "total_services": 98,
+    "count_add_slot": 15,
+    "count_cut": 12,
+    "count_no_change": 71,
+    "total_allocated_pkm": 1188875.1015381617,
+    "quadrant_counts": {
+      "UNDERSUPPLY": 39,
+      "OVERSUPPLY": 38,
+      "INEFFICIENT": 21
+    },
+    "quadrant_pcts": {
+      "UNDERSUPPLY": 39.8,
+      "OVERSUPPLY": 38.8,
+      "INEFFICIENT": 21.4
+    },
+    "total_revenue": 1599706.619786719,
+    "total_contribution": 383506.6197867189,
+    "total_planned_kms": 48648.0,
+    "depot_avg_epk": 36.08019722764909,
+    "depot_avg_or": 0.606592282346056,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 234975.39326544857,
+      "OVERSUPPLY": 610121.2414562524,
+      "UNDERSUPPLY": 754609.9850650178
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -128574.60673455143,
+      "OVERSUPPLY": 135721.24145625244,
+      "UNDERSUPPLY": 376359.9850650178
+    }
+  },
+  "CONTONMENT": {
+    "depot": "CONTONMENT",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1734963.375,
+    "total_services": 280,
+    "count_add_slot": 119,
+    "count_cut": 10,
+    "count_no_change": 151,
+    "total_allocated_pkm": 1558071.920483978,
+    "quadrant_counts": {
+      "UNDERSUPPLY": 150,
+      "OVERSUPPLY": 120,
+      "INEFFICIENT": 10
+    },
+    "quadrant_pcts": {
+      "UNDERSUPPLY": 53.6,
+      "OVERSUPPLY": 42.9,
+      "INEFFICIENT": 3.6
+    },
+    "total_revenue": 2413364.7143200543,
+    "total_contribution": 1260471.2143200543,
+    "total_planned_kms": 46115.740000000005,
+    "depot_avg_epk": 54.581626732151406,
+    "depot_avg_or": 0.780495756787902,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 8073.664571123403,
+      "OVERSUPPLY": 896176.631803533,
+      "UNDERSUPPLY": 1509114.417945398
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -24066.335428876595,
+      "OVERSUPPLY": 330160.63180353295,
+      "UNDERSUPPLY": 954376.917945398
+    }
+  },
+  "HAKIMPET": {
+    "depot": "HAKIMPET",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 850078.25,
+    "total_services": 148,
+    "count_add_slot": 5,
+    "count_cut": 3,
+    "count_no_change": 140,
+    "total_allocated_pkm": 801846.8516927864,
+    "quadrant_counts": {
+      "OVERSUPPLY": 124,
+      "UNDERSUPPLY": 20,
+      "INEFFICIENT": 4
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 83.8,
+      "UNDERSUPPLY": 13.5,
+      "INEFFICIENT": 2.7
+    },
+    "total_revenue": 1270102.7739063725,
+    "total_contribution": 501710.5239063724,
+    "total_planned_kms": 30735.690000000002,
+    "depot_avg_epk": 41.425772093115896,
+    "depot_avg_or": 0.5796718631842759,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 10693.299368616323,
+      "OVERSUPPLY": 1036588.6881467757,
+      "UNDERSUPPLY": 222820.7863909804
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -3506.700631383678,
+      "OVERSUPPLY": 387821.4381467757,
+      "UNDERSUPPLY": 117395.7863909804
+    }
+  },
+  "HANAMKONDA": {
+    "depot": "HANAMKONDA",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1499594.25,
+    "total_services": 160,
+    "count_add_slot": 15,
+    "count_cut": 15,
+    "count_no_change": 130,
+    "total_allocated_pkm": 1207807.4685369553,
+    "quadrant_counts": {
+      "OVERSUPPLY": 101,
+      "UNDERSUPPLY": 40,
+      "INEFFICIENT": 19
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 63.1,
+      "UNDERSUPPLY": 25.0,
+      "INEFFICIENT": 11.9
+    },
+    "total_revenue": 1778319.2180640306,
+    "total_contribution": 542419.2180640305,
+    "total_planned_kms": 49436.0,
+    "depot_avg_epk": 41.058980870174004,
+    "depot_avg_or": 0.5908008293332389,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 99411.71086854294,
+      "OVERSUPPLY": 1202222.189073289,
+      "UNDERSUPPLY": 476685.31812219846
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -105813.28913145706,
+      "OVERSUPPLY": 380497.1890732891,
+      "UNDERSUPPLY": 267735.31812219846
+    }
+  },
+  "HYDERABAD-I": {
+    "depot": "HYDERABAD-I",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1781545.0,
+    "total_services": 109,
+    "count_add_slot": 48,
+    "count_cut": 11,
+    "count_no_change": 50,
+    "total_allocated_pkm": 1617574.4414109024,
+    "quadrant_counts": {
+      "UNDERSUPPLY": 65,
+      "OVERSUPPLY": 31,
+      "INEFFICIENT": 13
+    },
+    "quadrant_pcts": {
+      "UNDERSUPPLY": 59.6,
+      "OVERSUPPLY": 28.4,
+      "INEFFICIENT": 11.9
+    },
+    "total_revenue": 2219646.4077700726,
+    "total_contribution": 835846.4077700727,
+    "total_planned_kms": 55352.0,
+    "depot_avg_epk": 45.809344752320996,
+    "depot_avg_or": 0.7426350040216665,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 62850.599586815726,
+      "OVERSUPPLY": 565326.1247469787,
+      "UNDERSUPPLY": 1591469.6834362783
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -232299.40041318428,
+      "OVERSUPPLY": 157776.1247469787,
+      "UNDERSUPPLY": 910369.6834362781
+    }
+  },
+  "HYDERABAD-II": {
+    "depot": "HYDERABAD-II",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1476617.5,
+    "total_services": 84,
+    "count_add_slot": 40,
+    "count_cut": 0,
+    "count_no_change": 44,
+    "total_allocated_pkm": 1372769.3218335276,
+    "quadrant_counts": {
+      "UNDERSUPPLY": 59,
+      "OVERSUPPLY": 24,
+      "INEFFICIENT": 1
+    },
+    "quadrant_pcts": {
+      "UNDERSUPPLY": 70.2,
+      "OVERSUPPLY": 28.6,
+      "INEFFICIENT": 1.2
+    },
+    "total_revenue": 1899596.1542566356,
+    "total_contribution": 901971.1542566355,
+    "total_planned_kms": 39905.0,
+    "depot_avg_epk": 50.639765568977495,
+    "depot_avg_or": 0.8118318788697947,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 20758.322177011363,
+      "OVERSUPPLY": 489574.48197436135,
+      "UNDERSUPPLY": 1389263.3501052628
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -741.6778229886368,
+      "OVERSUPPLY": 111774.48197436138,
+      "UNDERSUPPLY": 790938.3501052628
+    }
+  },
+  "IBRAHIMPATNAM": {
+    "depot": "IBRAHIMPATNAM",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1183937.125,
+    "total_services": 186,
+    "count_add_slot": 9,
+    "count_cut": 1,
+    "count_no_change": 176,
+    "total_allocated_pkm": 1129830.525696456,
+    "quadrant_counts": {
+      "OVERSUPPLY": 141,
+      "UNDERSUPPLY": 44,
+      "INEFFICIENT": 1
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 75.8,
+      "UNDERSUPPLY": 23.7,
+      "INEFFICIENT": 0.5
+    },
+    "total_revenue": 1860792.963772363,
+    "total_contribution": 762800.4637723629,
+    "total_planned_kms": 43919.7,
+    "depot_avg_epk": 44.45862645772413,
+    "depot_avg_or": 0.5991853160233612,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 0.0,
+      "OVERSUPPLY": 1455329.1061220646,
+      "UNDERSUPPLY": 405463.8576502981
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -4400.0,
+      "OVERSUPPLY": 545914.1061220648,
+      "UNDERSUPPLY": 221286.35765029813
+    }
+  },
+  "JANGAON": {
+    "depot": "JANGAON",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1778039.25,
+    "total_services": 111,
+    "count_add_slot": 3,
+    "count_cut": 0,
+    "count_no_change": 108,
+    "total_allocated_pkm": 1412563.0532976824,
+    "quadrant_counts": {
+      "OVERSUPPLY": 67,
+      "UNDERSUPPLY": 44
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 60.4,
+      "UNDERSUPPLY": 39.6
+    },
+    "total_revenue": 1914695.4828867908,
+    "total_contribution": 729970.4828867904,
+    "total_planned_kms": 47389.0,
+    "depot_avg_epk": 40.661772809591135,
+    "depot_avg_or": 0.6682482980804407,
+    "revenue_by_quadrant": {
+      "OVERSUPPLY": 1060042.7428534029,
+      "UNDERSUPPLY": 854652.7400333876
+    },
+    "contribution_by_quadrant": {
+      "OVERSUPPLY": 324592.742853403,
+      "UNDERSUPPLY": 405377.7400333876
+    }
+  },
+  "KARIMNAGAR-I": {
+    "depot": "KARIMNAGAR-I",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1159891.75,
+    "total_services": 100,
+    "count_add_slot": 0,
+    "count_cut": 22,
+    "count_no_change": 78,
+    "total_allocated_pkm": 818153.4184236152,
+    "quadrant_counts": {
+      "OVERSUPPLY": 65,
+      "INEFFICIENT": 32,
+      "UNDERSUPPLY": 3
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 65.0,
+      "INEFFICIENT": 32.0,
+      "UNDERSUPPLY": 3.0
+    },
+    "total_revenue": 1136987.1822989865,
+    "total_contribution": 62612.18229898636,
+    "total_planned_kms": 42975.0,
+    "depot_avg_epk": 27.79430633446842,
+    "depot_avg_or": 0.44708196166463293,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 257759.70662203783,
+      "OVERSUPPLY": 832580.3953915264,
+      "UNDERSUPPLY": 46647.08028542208
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -172490.29337796217,
+      "OVERSUPPLY": 216255.39539152643,
+      "UNDERSUPPLY": 18847.080285422082
+    }
+  },
+  "KUKATPALLY": {
+    "depot": "KUKATPALLY",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1041589.1875,
+    "total_services": 205,
+    "count_add_slot": 12,
+    "count_cut": 18,
+    "count_no_change": 175,
+    "total_allocated_pkm": 950218.7166603936,
+    "quadrant_counts": {
+      "OVERSUPPLY": 145,
+      "UNDERSUPPLY": 39,
+      "INEFFICIENT": 21
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 70.7,
+      "UNDERSUPPLY": 19.0,
+      "INEFFICIENT": 10.2
+    },
+    "total_revenue": 1433501.0941147828,
+    "total_contribution": 500874.5941147826,
+    "total_planned_kms": 37305.06,
+    "depot_avg_epk": 39.82582565260906,
+    "depot_avg_or": 0.5709025436235374,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 47286.02363276502,
+      "OVERSUPPLY": 1054211.307350986,
+      "UNDERSUPPLY": 332003.76313103177
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -40390.47636723498,
+      "OVERSUPPLY": 364311.3073509858,
+      "UNDERSUPPLY": 176953.76313103174
+    }
+  },
+  "MAHABOOBABAD": {
+    "depot": "MAHABOOBABAD",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1032282.0625,
+    "total_services": 74,
+    "count_add_slot": 0,
+    "count_cut": 5,
+    "count_no_change": 69,
+    "total_allocated_pkm": 766023.5637440085,
+    "quadrant_counts": {
+      "OVERSUPPLY": 51,
+      "INEFFICIENT": 12,
+      "UNDERSUPPLY": 11
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 68.9,
+      "INEFFICIENT": 16.2,
+      "UNDERSUPPLY": 14.9
+    },
+    "total_revenue": 1037696.4813915467,
+    "total_contribution": 286096.4813915468,
+    "total_planned_kms": 30064.0,
+    "depot_avg_epk": 34.48601860687147,
+    "depot_avg_or": 0.5679832946142117,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 96628.92536239425,
+      "OVERSUPPLY": 730906.8400072427,
+      "UNDERSUPPLY": 210160.71602190976
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -35821.07463760576,
+      "OVERSUPPLY": 224006.84000724275,
+      "UNDERSUPPLY": 97910.71602190977
+    }
+  },
+  "NARSAMPET": {
+    "depot": "NARSAMPET",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1235396.875,
+    "total_services": 88,
+    "count_add_slot": 0,
+    "count_cut": 6,
+    "count_no_change": 82,
+    "total_allocated_pkm": 968101.0649307146,
+    "quadrant_counts": {
+      "OVERSUPPLY": 66,
+      "UNDERSUPPLY": 12,
+      "INEFFICIENT": 10
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 75.0,
+      "UNDERSUPPLY": 13.6,
+      "INEFFICIENT": 11.4
+    },
+    "total_revenue": 1281903.9535648017,
+    "total_contribution": 332428.9535648018,
+    "total_planned_kms": 37979.0,
+    "depot_avg_epk": 33.93270632163323,
+    "depot_avg_or": 0.572442144134381,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 88709.14766885011,
+      "OVERSUPPLY": 994258.900055747,
+      "UNDERSUPPLY": 198935.90584020462
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -26765.85233114989,
+      "OVERSUPPLY": 274308.900055747,
+      "UNDERSUPPLY": 84885.90584020462
+    }
+  },
+  "NIZAMABAD-I": {
+    "depot": "NIZAMABAD-I",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1259262.5,
+    "total_services": 124,
+    "count_add_slot": 0,
+    "count_cut": 28,
+    "count_no_change": 96,
+    "total_allocated_pkm": 1137009.024472266,
+    "quadrant_counts": {
+      "OVERSUPPLY": 72,
+      "INEFFICIENT": 35,
+      "UNDERSUPPLY": 17
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 58.1,
+      "INEFFICIENT": 28.2,
+      "UNDERSUPPLY": 13.7
+    },
+    "total_revenue": 1520181.6197559393,
+    "total_contribution": 240656.61975593935,
+    "total_planned_kms": 51181.0,
+    "depot_avg_epk": 30.486425949925046,
+    "depot_avg_or": 0.5062156300571218,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 349330.8678442289,
+      "OVERSUPPLY": 879273.4470509092,
+      "UNDERSUPPLY": 291577.3048608012
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -104019.13215577108,
+      "OVERSUPPLY": 218973.4470509092,
+      "UNDERSUPPLY": 125702.3048608012
+    }
+  },
+  "PARKAL": {
+    "depot": "PARKAL",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 934747.6875,
+    "total_services": 69,
+    "count_add_slot": 0,
+    "count_cut": 7,
+    "count_no_change": 62,
+    "total_allocated_pkm": 627365.5102461835,
+    "quadrant_counts": {
+      "OVERSUPPLY": 54,
+      "INEFFICIENT": 14,
+      "UNDERSUPPLY": 1
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 78.3,
+      "INEFFICIENT": 20.3,
+      "UNDERSUPPLY": 1.4
+    },
+    "total_revenue": 847628.7215989853,
+    "total_contribution": 112303.72159898523,
+    "total_planned_kms": 29413.0,
+    "depot_avg_epk": 29.516623693412964,
+    "depot_avg_or": 0.4885669014295714,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 133893.3772834778,
+      "OVERSUPPLY": 698985.0309431746,
+      "UNDERSUPPLY": 14750.313372332865
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -35906.6227165222,
+      "OVERSUPPLY": 141960.03094317458,
+      "UNDERSUPPLY": 6250.313372332865
+    }
+  },
+  "THORROR": {
+    "depot": "THORROR",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1451578.5,
+    "total_services": 92,
+    "count_add_slot": 7,
+    "count_cut": 2,
+    "count_no_change": 83,
+    "total_allocated_pkm": 1168910.186717919,
+    "quadrant_counts": {
+      "OVERSUPPLY": 55,
+      "UNDERSUPPLY": 34,
+      "INEFFICIENT": 3
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 59.8,
+      "UNDERSUPPLY": 37.0,
+      "INEFFICIENT": 3.3
+    },
+    "total_revenue": 1622238.7859533655,
+    "total_contribution": 625838.7859533653,
+    "total_planned_kms": 39856.0,
+    "depot_avg_epk": 41.18275705719725,
+    "depot_avg_or": 0.6615481852546373,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 22022.336799033073,
+      "OVERSUPPLY": 897752.1566176269,
+      "UNDERSUPPLY": 702464.2925367054
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -12577.663200966927,
+      "OVERSUPPLY": 289602.15661762684,
+      "UNDERSUPPLY": 348814.2925367054
+    }
+  },
+  "WARANGAL-I": {
+    "depot": "WARANGAL-I",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 1908656.0,
+    "total_services": 135,
+    "count_add_slot": 19,
+    "count_cut": 11,
+    "count_no_change": 105,
+    "total_allocated_pkm": 1736051.1624728804,
+    "quadrant_counts": {
+      "OVERSUPPLY": 71,
+      "UNDERSUPPLY": 48,
+      "INEFFICIENT": 16
+    },
+    "quadrant_pcts": {
+      "OVERSUPPLY": 52.6,
+      "UNDERSUPPLY": 35.6,
+      "INEFFICIENT": 11.9
+    },
+    "total_revenue": 2553840.3900952796,
+    "total_contribution": 811440.3900952793,
+    "total_planned_kms": 69696.0,
+    "depot_avg_epk": 39.643718578980234,
+    "depot_avg_or": 0.6078048624756149,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 206676.77792931735,
+      "OVERSUPPLY": 1423536.948920278,
+      "UNDERSUPPLY": 923626.6632456839
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -96273.22207068265,
+      "OVERSUPPLY": 425986.94892027805,
+      "UNDERSUPPLY": 481726.6632456839
+    }
+  },
+  "WARANGAL-II": {
+    "depot": "WARANGAL-II",
+    "target_date": "2026-02-15",
+    "predicted_depot_pkm": 2622579.5,
+    "total_services": 161,
+    "count_add_slot": 57,
+    "count_cut": 7,
+    "count_no_change": 97,
+    "total_allocated_pkm": 2599633.2766892584,
+    "quadrant_counts": {
+      "UNDERSUPPLY": 104,
+      "OVERSUPPLY": 49,
+      "INEFFICIENT": 8
+    },
+    "quadrant_pcts": {
+      "UNDERSUPPLY": 64.6,
+      "OVERSUPPLY": 30.4,
+      "INEFFICIENT": 5.0
+    },
+    "total_revenue": 3863779.876899941,
+    "total_contribution": 1930379.876899941,
+    "total_planned_kms": 77336.0,
+    "depot_avg_epk": 50.33343023300154,
+    "depot_avg_or": 0.7578221941215169,
+    "revenue_by_quadrant": {
+      "INEFFICIENT": 25904.54561455555,
+      "OVERSUPPLY": 1027195.2298110477,
+      "UNDERSUPPLY": 2810680.1014743377
+    },
+    "contribution_by_quadrant": {
+      "INEFFICIENT": -78295.45438544445,
+      "OVERSUPPLY": 381745.2298110477,
+      "UNDERSUPPLY": 1626930.1014743377
+    }
+  }
+}

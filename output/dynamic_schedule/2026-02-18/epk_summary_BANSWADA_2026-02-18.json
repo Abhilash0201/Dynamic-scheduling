@@ -1,0 +1,35 @@
+{
+  "depot": "BANSWADA",
+  "target_date": "2026-02-18",
+  "predicted_depot_pkm": 1284798.125,
+  "total_services": 87,
+  "count_add_slot": 20,
+  "count_cut": 10,
+  "count_no_change": 57,
+  "total_allocated_pkm": 1118766.938613963,
+  "quadrant_counts": {
+    "UNDERSUPPLY": 51,
+    "OVERSUPPLY": 24,
+    "INEFFICIENT": 12
+  },
+  "quadrant_pcts": {
+    "UNDERSUPPLY": 58.6,
+    "OVERSUPPLY": 27.6,
+    "INEFFICIENT": 13.8
+  },
+  "total_revenue": 1476333.8947423606,
+  "total_contribution": 588508.8947423606,
+  "total_planned_kms": 35513.0,
+  "depot_avg_epk": 40.870052397110975,
+  "depot_avg_or": 0.6941854459654211,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 54845.49287874208,
+    "OVERSUPPLY": 368957.82017307164,
+    "UNDERSUPPLY": 1052530.5816905468
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -52779.50712125792,
+    "OVERSUPPLY": 118207.82017307164,
+    "UNDERSUPPLY": 523080.58169054677
+  }
+}

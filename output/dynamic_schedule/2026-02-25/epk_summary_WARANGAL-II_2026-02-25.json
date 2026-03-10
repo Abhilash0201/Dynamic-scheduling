@@ -1,0 +1,35 @@
+{
+  "depot": "WARANGAL-II",
+  "target_date": "2026-02-25",
+  "predicted_depot_pkm": 2047695.375,
+  "total_services": 161,
+  "count_add_slot": 7,
+  "count_cut": 7,
+  "count_no_change": 147,
+  "total_allocated_pkm": 2032221.532572161,
+  "quadrant_counts": {
+    "OVERSUPPLY": 118,
+    "UNDERSUPPLY": 33,
+    "INEFFICIENT": 10
+  },
+  "quadrant_pcts": {
+    "OVERSUPPLY": 73.3,
+    "UNDERSUPPLY": 20.5,
+    "INEFFICIENT": 6.2
+  },
+  "total_revenue": 3036471.409556507,
+  "total_contribution": 1103071.4095565074,
+  "total_planned_kms": 77336.0,
+  "depot_avg_epk": 39.52333301815766,
+  "depot_avg_or": 0.5929673818529975,
+  "revenue_by_quadrant": {
+    "INEFFICIENT": 52563.280845526504,
+    "OVERSUPPLY": 2177753.5781336427,
+    "UNDERSUPPLY": 806154.5505773381
+  },
+  "contribution_by_quadrant": {
+    "INEFFICIENT": -73886.7191544735,
+    "OVERSUPPLY": 742653.5781336427,
+    "UNDERSUPPLY": 434304.5505773381
+  }
+}
